@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service King | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                    <img src="logo.png" alt="Service King Logo">
+                    <span class="welcome-text">Welcome To Service King</span>
+            </div>
+            <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="javascript:void(0)" onclick="openSelectionModal()">VPN License Key</a></li>
+    <li><a href="javascript:void(0)" onclick="openContactModal()">Contact Us</a></li>
+          </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>We Provide IT Professional Services</h1>
+            <p>လူကြီးမင်းရဲ့ IT Service လိုအပ်ချက်မှန်သမျှကို စိတ်ချယုံကြည်စွာဖြင့် Service King မှာရယူလိုက်ပါ။</p>
+            <a href="#contact" class="btn">Get Started</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="service-container">
+            <div class="service-box">
+                <h3>Repairing</h3>
+                <p>Computer Dekstop,Laptop & Printer အမျိုးမျိုးကို အမြန်ဆုံး ပြုပြင်ပေးပါသည်။</p>
+            </div>
+            <div class="service-box">
+                <h3>Cleaning</h3>
+                <p>သန့်ရှင်းသပ်ရပ်သော Computer တစ်ခုဖြစ်အောင် ဝန်ဆောင်မှုပေးပါသည်။</p>
+            </div>
+            <div class="service-box">
+                <h3>Maintenance</h3>
+                <p>ရေရှည်တည်တံ့စေရန် စနစ်တကျ ထိန်းသိမ်းစောင့်ရှောက်ပေးပါသည်။</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="vpn" class="vpn-section">
+    <h2>VPN License Key Services</h2>
+    <p>မြန်နှုန်းမြင့်ပြီး လုံခြုံစိတ်ချရတဲ့ VPN License Price များကို  VPN License Key Button လေးကိုနှိပ်ပြီး ကြည့်ရှု့နိုင်ပါပြီ။</p>
+    
+    <div class="vpn-container">
+        <div class="vpn-card">
+            <img src="hiddify.png" alt="Hiddify App"> <h3>Hiddify VPN</h3>
+        </div>
+        <div class="vpn-card">
+            <img src="outline.png" alt="Outline App"> <h3>Outline VPN</h3>
+        </div>
+    </div>
+</section>
+
+    <section class="reviews">
+        <h2>Customer Reviews</h2>
+        <div class="review-container">
+            <div class="review-card">
+                <p>"ဝန်ဆောင်မှု အရမ်းကောင်းပါတယ်။ အချိန်တိကျပြီး ကျွမ်းကျင်မှုရှိလို့ အားရကျေနပ်မိပါတယ်။"</p>
+                <h4>- Aung </h4>
+            </div>
+            <div class="review-card">
+                <p>"Service King နဲ့ လုပ်ရတာ စိတ်ချရတယ်။ ဈေးနှုန်းကလည်း သင့်တင့်ပါတယ်။"</p>
+                <h4>- Su Su</h4>
+            </div>
+        </div>
+    </section>
+        <section id="contact-details" class="contact-section">
+    <h2>Contact Us</h2>
+    <p>ကျွန်ုပ်တို့အား အောက်ပါနည်းလမ်းများဖြင့် ဆက်သွယ်နိုင်ပါသည်။</p>
+    
+    <div class="contact-grid">
+        <div class="contact-card">
+            <h3>Direct Contact</h3>
+            <p>📞 Phone: <a href="tel:09777789603">09 777789603</a></p>
+            <p>📧 Email: <a href="mailto:info@serviceking.com">info@serviceking.com</a></p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Social Media</h3>
+            <div class="social-links">
+                <a href="https://t.me/ThureinIT" target="_blank" class="social-btn telegram">Telegram</a>
+                <a href="viber://chat?number=+959777789603" class="social-btn viber">Viber</a>
+                <a href="https://www.facebook.com/servicekingIT" target="_blank" class="social-btn facebook">Facebook Page</a>
+            </div>
+        </div>
+    </div>
+</section>
+        
+    
+
+<div id="priceModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        
+        <div id="selectionView">
+            <h2>Select VPN Type</h2>
+            <div style="display: flex; justify-content: space-around; margin-top: 20px;">
+                <div onclick="showPrices('hiddify')" style="cursor:pointer; text-align: center;">
+                    <img src="hiddify.png" width="80" alt="Hiddify">
+                    <p>Hiddify</p>
+                </div>
+                <div onclick="showPrices('outline')" style="cursor:pointer; text-align: center;">
+                    <img src="outline.png" width="80" alt="Outline">
+                    <p>Outline</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="priceView" style="display:none;">
+            <div style="text-align: left;">
+                <button onclick="backToSelection()" style="cursor:pointer; padding: 5px 10px; margin-bottom: 10px;">← Back</button>
+            </div>
+            <h2 id="modalTitle">Pricing</h2>
+            <div id="priceDetails" style="margin: 20px 0;"></div>
+            <a href="#contact-form" class="btn" onclick="closeModal()">Buy Now</a>
+        </div>
+    </div>
+</div>
+
+<div id="contactModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeContactModal()">&times;</span>
+        <h2>Contact Us</h2>
+        <p style="margin-bottom: 20px;">ကျွန်ုပ်တို့အား အောက်ပါနည်းလမ်းများဖြင့် ဆက်သွယ်နိုင်ပါသည်။</p>
+        
+        <div class="contact-info-list" style="text-align: left;">
+            <p>📞 Phone: <a href="tel:09777789603">09777789603</a></p>
+            <p>📧 Email: <a href="mailto:info@serviceking.com">info@serviceking.com</a></p>
+            <hr style="margin: 15px 0;">
+            <div class="social-links">
+                <a href="https://t.me/ThureinIT" target="_blank" class="social-btn telegram">Telegram</a>
+                <a href="viber://chat?number=+959777789603" class="social-btn viber">Viber</a>
+                <a href="https://www.facebook.com/servicekingIT" target="_blank" class="social-btn facebook">Facebook Page</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <footer id="contact">
+        <p>© 2024 Service King. All Rights Reserved.</p>
+        <p>Contact: 09-777789603</p>
+        <p>Email: heinthureinsoe.it@gmail.com</p>
+    </footer>
+
+    <script>
+    // Contact Modal အတွက် Variables
+var contactModal = document.getElementById("contactModal");
+
+// Contact Modal ဖွင့်ရန်
+function openContactModal() {
+    contactModal.style.display = "block";
+}
+
+// Contact Modal ပိတ်ရန်
+function closeContactModal() {
+    contactModal.style.display = "none";
+}
+
+// Modal အပြင်ဘက်ကို နှိပ်ရင် ပိတ်သွားအောင် (အရင် code ထဲမှာ ဒါလေး ထပ်ဖြည့်ပေးပါ)
+window.onclick = function(event) {
+    if (event.target == modal) {
+        closeModal();
+    }
+    if (event.target == contactModal) {
+        closeContactModal();
+    }
+}
+
+
+    // Variables သတ်မှတ်ခြင်း
+    var modal = document.getElementById("priceModal");
+    var selectionView = document.getElementById("selectionView");
+    var priceView = document.getElementById("priceView");
+
+    // Menu ကနေ နှိပ်ရင် ပုံတွေပြမယ့် Function
+    function openSelectionModal() {
+        modal.style.display = "block";
+        selectionView.style.display = "block"; // ပုံတွေကို ပြမယ်
+        priceView.style.display = "none";      // ဈေးနှုန်းကို ခဏဖျောက်မယ်
+    }
+
+    // ပုံကို နှိပ်ရင် ဈေးနှုန်းပြမယ့် Function
+function showPrices(type) {
+    var title = document.getElementById("modalTitle");
+    var details = document.getElementById("priceDetails");
+    var buyBtn = document.querySelector(".modal-content .btn"); // Buy Now ခလုတ်ကို ယူမယ်
+
+    selectionView.style.display = "none";
+    priceView.style.display = "block";
+
+    // သင့်ရဲ့ Facebook Page Link ကို ဒီမှာထည့်ပါ
+    var messengerLink = "https://www.messenger.com/t/100277911743322"; 
+
+    if (type === 'hiddify') {
+        title.innerText = "Hiddify Pricing";
+        details.innerHTML = "<p>1 Month - 6,000 Ks</p><p>3 Months - 15,000 Ks</p>";
+        buyBtn.href = messengerLink; // Link ချိတ်ပေးလိုက်တာပါ
+    } else if (type === 'outline') {
+        title.innerText = "Outline Pricing";
+        details.innerHTML = "<p>1 Month - 6,000 Ks</p><p>3 Months - 15,000 Ks</p>";
+        buyBtn.href = messengerLink;
+    }
+}
+
+    // ပြန်ဆုတ်ဖို့ Function
+    function backToSelection() {
+        selectionView.style.display = "block";
+        priceView.style.display = "none";
+    }
+
+    // Modal ပိတ်ဖို့ Function
+    function closeModal() {
+        modal.style.display = "none";
+    }
+
+    // အပြင်ဘက်ကို နှိပ်ရင် ပိတ်သွားအောင်
+    window.onclick = function(event) {
+        if (event.target == modal) {
+            closeModal();
+        }
+    }
+</script>
+</body>
+</html>
